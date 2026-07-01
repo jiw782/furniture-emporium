@@ -1,0 +1,36 @@
+.button {
+  margin-top: 30px;
+  width: 440px;
+  background-color: green;
+  height: 30px;
+  border-radius: 10px;
+}
+.box {
+  box-sizing: border-box;
+  width: 500px;
+  height: 300px;
+  margin: 20px;
+  border: 1px solid;
+  padding: 30px;
+  background-color: beige;
+}
+.price {
+  color: green;
+  display: inline;
+  font-size: 20px;
+}
+.oldprice {
+  display: inline;
+}
+h1 {
+  font-family: "Courier New", Courier, monospace;
+}
+p {
+  color: grey;
+  font-size: 15px;
+}
+
+#p1 {
+  font-size: 20px;
+  color: black;
+}
